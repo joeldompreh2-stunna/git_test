@@ -1,0 +1,1 @@
+"This is stunna, I'm currently enrolled in odin's project to become a fullstack developer."
